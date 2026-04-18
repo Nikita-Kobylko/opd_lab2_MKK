@@ -1,4 +1,17 @@
-[8692:25284:0417/195151.278:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[8692:25284:0417/195151.340:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[316:20576:0417/195154.629:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-CE332EA8414F1C60E827D58DEEC99F97 will be ignored
-[8692:25284:0417/195417.379:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[13844:6220:0418/210600.786:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13844:6220:0418/210600.819:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[13844:6220:0418/210600.884:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[13844:12804:0418/210602.914:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13844:12804:0418/210602.915:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13844:12804:0418/210602.916:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13844:12804:0418/210602.917:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13844:23340:0418/210603.573:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13844:23340:0418/210603.575:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26404:1760:0418/210603.936:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C0EE5914B42A81E644D270E26F1E548F will be ignored
+[13844:19080:0418/210604.617:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[13844:6220:0418/210604.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13844:6220:0418/210604.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13844:6220:0418/210604.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13844:6220:0418/210604.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13844:19080:0418/210604.788:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13844:6220:0418/210643.784:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

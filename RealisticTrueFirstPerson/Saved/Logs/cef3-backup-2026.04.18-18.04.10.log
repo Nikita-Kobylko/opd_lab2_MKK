@@ -1,0 +1,24 @@
+[5096:7860:0418/210403.455:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[5096:7860:0418/210403.525:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5096:7860:0418/210405.815:WARNING:alloy_constrained_window_views_client.cc(77)] No likely focused browser
+[5096:9964:0418/210405.841:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5096:9964:0418/210405.844:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5096:9964:0418/210405.846:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5096:9964:0418/210405.847:WARNING:leveldb_database.cc(141)] Unable to open D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18404:10492:0418/210406.715:ERROR:backend_impl.cc(989)] Critical error found -8
+[5096:22524:0418/210406.724:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5096:22524:0418/210406.728:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18404:10492:0418/210406.785:WARNING:storage_block-inl.h(138)] Failed data load.
+[18404:10492:0418/210406.785:WARNING:storage_block-inl.h(138)] Failed data load.
+[18404:10492:0418/210406.786:WARNING:storage_block-inl.h(138)] Failed data load.
+[18404:10492:0418/210406.786:WARNING:storage_block-inl.h(138)] Failed data load.
+[18404:10492:0418/210406.788:ERROR:entry_impl.cc(955)] Failed to save user data
+[18404:10492:0418/210406.788:ERROR:entry_impl.cc(955)] Failed to save user data
+[1076:27408:0418/210407.988:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-6DD46DA2AB68F9BD7289A8DE89483038 will be ignored
+[5096:11328:0418/210408.627:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[5096:7860:0418/210408.796:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[5096:7860:0418/210408.796:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[5096:7860:0418/210408.796:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[5096:7860:0418/210408.796:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[5096:11328:0418/210408.799:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[12360:9564:0418/210410.665:ERROR:command_buffer_proxy_impl.cc(325)] GPU state invalid after WaitForGetOffsetInRange.

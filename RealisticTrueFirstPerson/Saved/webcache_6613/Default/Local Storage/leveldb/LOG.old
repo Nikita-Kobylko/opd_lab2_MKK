@@ -1,3 +1,2 @@
-2026/04/17-19:34:11.732 6234 Reusing MANIFEST D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/04/17-19:34:11.738 6234 Recovering log #3
-2026/04/17-19:34:11.740 6234 Reusing old log D:\UE_sem2_opd\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/04/17-21:19:15.324 7568 Creating DB D:\nodejs\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\Local Storage\leveldb since it was missing.
+2026/04/17-21:19:15.337 7568 Reusing MANIFEST D:\nodejs\opd_lab2_MKK\RealisticTrueFirstPerson\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
